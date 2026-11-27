@@ -1,0 +1,25 @@
+{
+  "xpMultiplier": 1.0,
+  "tierRequirements": [
+    1,
+    5,
+    10,
+    15,
+    20
+  ],
+  "bossHealth": [
+    200,
+    300,
+    400,
+    500,
+    600
+  ],
+  "bossDamage": [
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "keyDropChance": 1.0
+}

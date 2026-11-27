@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "AOA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "O": "minecraft:obsidian"
+  },
+  "result": {
+    "id": "obsidianhorizont:dungeon_key_t3",
+    "count": 1
+  }
+}
