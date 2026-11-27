@@ -1,12 +1,12 @@
 package com.obsidianhorizont.purpledepths;
 
 import com.mojang.brigadier.arguments.IntegerArgumentType;
+import net.minecraft.item.Item;
 import com.mojang.brigadier.arguments.StringArgumentType;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.fabricmc.fabric.api.entity.event.v1.ServerLivingEntityEvents;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
-import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
 import net.fabricmc.fabric.api.event.player.UseItemCallback;
 import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
@@ -45,7 +45,7 @@ public class PurpleDepths implements ModInitializer {
         for (int i=0;i<5;i++) {
             final int tier=i+1;
             KEYS[i]=Registry.register(Registries.ITEM, Identifier.of(MODID,"dungeon_key_t"+tier),
-                new Item(new FabricItemSettings().maxCount(16)));
+                new Item(new Item.Settings().maxCount(16)));
         }
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(entries -> {
             for (Item key: KEYS) entries.add(key);
