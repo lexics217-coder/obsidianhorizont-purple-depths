@@ -1,6 +1,7 @@
 package com.obsidianhorizont.purpledepths;
 
 import com.mojang.brigadier.arguments.IntegerArgumentType;
+import net.minecraft.entity.boss.dragon.EnderDragonEntity;
 import net.minecraft.item.Item;
 import com.mojang.brigadier.arguments.StringArgumentType;
 import net.fabricmc.api.ModInitializer;
